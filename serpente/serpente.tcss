@@ -1,0 +1,590 @@
+/* Palette Dracula
+   bg #282a36  scuro #1e1f29  riga #44475a  testo #f8f8f2  commento #6272a4
+   verde #50fa7b  azzurro #8be9fd  giallo #f1fa8c  arancio #ffb86c
+   rosa #ff79c6  viola #bd93f9  rosso #ff5555 */
+
+Screen {
+    background: #1e1f29;
+}
+
+Footer {
+    background: #191a21;
+}
+
+/* ------------------------------------------------ HUD */
+#hud {
+    height: 1;
+    background: #191a21;
+    padding: 0 1;
+}
+
+/* ------------------------------------------------ titolo */
+#titolo {
+    align: center middle;
+    height: 1fr;
+}
+
+#logo {
+    width: 100%;
+    height: 6;
+    content-align: center middle;
+}
+
+#slogan {
+    width: 100%;
+    text-align: center;
+    margin: 1 0 1 0;
+}
+
+#titolo-centro {
+    width: 80;
+    height: auto;
+    align: center middle;
+}
+
+#mascotte {
+    width: 30;
+    height: 10;
+    margin: 1 4 0 0;
+}
+
+#menu {
+    width: 46;
+    height: auto;
+    border: round #6272a4;
+    padding: 1 2;
+    background: #282a36;
+}
+
+#riepilogo {
+    margin-bottom: 1;
+    height: auto;
+}
+
+#menu Button {
+    width: 100%;
+    height: 1;
+    min-height: 1;
+    border: none;
+    margin-top: 1;
+    background: #44475a 40%;
+    text-align: left;
+    padding: 0 2;
+}
+
+#menu Button:focus, #menu Button:hover {
+    background: #50fa7b;
+    color: #282a36;
+    text-style: bold;
+}
+
+Button {
+    border: tall #44475a;
+    background: #44475a;
+    color: #f8f8f2;
+    text-style: bold;
+}
+
+Button:hover {
+    background: #6272a4;
+    border: tall #6272a4;
+}
+
+Button:focus {
+    border: tall #bd93f9;
+    text-style: bold reverse;
+}
+
+Button.-success {
+    background: #50fa7b 25%;
+    border: tall #50fa7b;
+    color: #50fa7b;
+}
+
+Button.-success:focus {
+    background: #50fa7b;
+    color: #282a36;
+    text-style: bold;
+}
+
+Button.-error {
+    background: #ff5555 20%;
+    border: tall #ff5555;
+    color: #ff5555;
+}
+
+#azzera {
+    color: #ff79c6;
+}
+
+/* ------------------------------------------------ conferma */
+Conferma {
+    align: center middle;
+    background: #000000 60%;
+}
+
+#conferma {
+    width: 60;
+    height: auto;
+    border: thick #ff5555;
+    background: #282a36;
+    padding: 1 2;
+}
+
+#conferma-testo {
+    margin-bottom: 1;
+}
+
+#conferma-bottoni {
+    height: auto;
+    align: center middle;
+}
+
+#conferma-bottoni Button {
+    margin: 0 2;
+    min-width: 12;
+}
+
+/* ------------------------------------------------ percorso */
+#mappa-corpo {
+    height: 1fr;
+}
+
+#percorso {
+    width: 1fr;
+    padding: 1 2;
+    scrollbar-color: #6272a4;
+    scrollbar-background: #1e1f29;
+    scrollbar-size-vertical: 1;
+}
+
+.sezione {
+    width: 100%;
+    height: auto;
+    padding: 0 2;
+    margin: 1 0 1 0;
+    background: #282a36;
+}
+
+.sezione.chiusa {
+    opacity: 70%;
+}
+
+.unita {
+    width: 100%;
+    max-width: 76;
+    height: auto;
+    padding: 0 2;
+    margin: 1 0 1 0;
+}
+
+.unita.chiusa {
+    opacity: 55%;
+}
+
+.nodo {
+    width: 34;
+    height: 4;
+    padding: 0 1;
+    border: round #44475a;
+    background: #1e1f29;
+}
+
+.nodo.esame {
+    width: 46;
+    height: 4;
+    border: double #6272a4;
+    background: #282a36;
+    margin: 1 0 0 0;
+}
+
+.nodo.aperto {
+    border: round #50fa7b;
+    background: #50fa7b 8%;
+}
+
+.nodo.esame.aperto {
+    border: double #f1fa8c;
+    background: #f1fa8c 6%;
+}
+
+.nodo.prossimo {
+    border: heavy #50fa7b;
+    background: #50fa7b 18%;
+}
+
+.nodo.fatto {
+    border: round #6272a4;
+    background: #282a36;
+}
+
+.nodo.esame.fatto {
+    border: double #50fa7b;
+}
+
+.nodo.bloccato {
+    border: round #2f3140;
+    background: #1e1f29;
+}
+
+.nodo:hover {
+    background: #44475a;
+}
+
+.nodo:focus {
+    border: heavy #f1fa8c;
+    background: #f1fa8c 12%;
+}
+
+.ponte {
+    width: 1;
+    height: 1;
+    color: #44475a;
+}
+
+.ponte.acceso {
+    color: #50fa7b;
+    text-style: bold;
+}
+
+#fine-percorso {
+    width: 100%;
+    margin: 2 0 1 0;
+}
+
+#pannello {
+    width: 48;
+    border-left: tall #44475a;
+    background: #282a36;
+    padding: 1 2;
+}
+
+#p-arte {
+    height: 9;
+    content-align: center bottom;
+}
+
+#p-info {
+    height: auto;
+    margin: 1 0;
+    padding: 1 0;
+    border-top: dashed #44475a;
+    border-bottom: dashed #44475a;
+}
+
+#p-cert {
+    height: 1fr;
+}
+
+#p-ripasso {
+    width: 100%;
+    background: #f1fa8c 15%;
+    border: tall #f1fa8c;
+    color: #f1fa8c;
+}
+
+#p-ripasso:hover, #p-ripasso:focus {
+    background: #f1fa8c;
+    color: #282a36;
+}
+
+/* ------------------------------------------------ livello */
+#corpo {
+    height: 1fr;
+}
+
+#lezione {
+    width: 44%;
+    min-width: 40;
+    border: round #44475a;
+    background: #282a36;
+    padding: 0 1;
+    scrollbar-color: #6272a4;
+    scrollbar-size-vertical: 1;
+}
+
+#lezione-titolo {
+    margin: 1 1 0 1;
+}
+
+#lezione-testo {
+    background: #282a36;
+    margin: 0;
+}
+
+#missione {
+    border: heavy #f1fa8c;
+    border-title-color: #f1fa8c;
+    border-title-style: bold;
+    border-subtitle-color: #50fa7b;
+    padding: 0 1;
+    margin: 1 1;
+    background: #f1fa8c 8%;
+}
+
+#atteso {
+    border: round #50fa7b;
+    border-title-color: #50fa7b;
+    border-title-style: bold;
+    border-subtitle-color: #6272a4;
+    padding: 0 1;
+    margin: 0 1 1 1;
+    background: #191a21;
+}
+
+#destra {
+    width: 1fr;
+}
+
+#strumenti {
+    height: 3;
+}
+
+.strumento {
+    min-width: 10;
+    width: 1fr;
+    margin: 0 0 0 1;
+}
+
+.strumento.esegui {
+    background: #50fa7b 25%;
+    border: tall #50fa7b;
+    color: #50fa7b;
+}
+
+.strumento.esegui:hover {
+    background: #50fa7b;
+    color: #282a36;
+}
+
+#editor {
+    height: 1fr;
+    border: round #bd93f9;
+    border-title-color: #bd93f9;
+    border-title-style: bold;
+    margin: 0 0 0 1;
+}
+
+#editor:focus {
+    border: round #ff79c6;
+    border-title-color: #ff79c6;
+}
+
+#fondo {
+    height: 16;
+    margin: 0 0 0 1;
+}
+
+#mini {
+    width: 13;
+    height: 3;
+    margin: 1 1 0 0;
+}
+
+#output-box {
+    border: round #6272a4;
+    border-title-color: #8be9fd;
+    border-title-style: bold;
+    border-subtitle-color: #f1fa8c;
+    background: #191a21;
+    padding: 0 1;
+    scrollbar-size-vertical: 1;
+}
+
+#output-box.ok {
+    border: round #50fa7b;
+    border-title-color: #50fa7b;
+}
+
+#output-box.ko {
+    border: round #ff5555;
+    border-title-color: #ff5555;
+}
+
+/* ------------------------------------------------ quiz */
+#quiz {
+    width: 1fr;
+    padding: 0 1;
+}
+
+#domanda {
+    margin: 1 1;
+}
+
+#snippet {
+    border: round #bd93f9;
+    border-title-color: #bd93f9;
+    height: auto;
+    background: #282a36;
+}
+
+#opzioni {
+    height: auto;
+    border: round #44475a;
+    border-title-color: #6272a4;
+    padding: 0 1;
+    margin-top: 1;
+}
+
+.opzione {
+    width: 100%;
+    text-align: left;
+    margin: 0;
+}
+
+.opzione.giusta, .opzione.giusta:disabled {
+    background: #50fa7b 30%;
+    border: tall #50fa7b;
+    color: #f8f8f2;
+    opacity: 100%;
+}
+
+.opzione.sbagliata, .opzione.sbagliata:disabled {
+    background: #ff5555 25%;
+    border: tall #ff5555;
+    color: #ff5555;
+    text-style: strike;
+}
+
+#quiz-fondo {
+    height: auto;
+    margin-top: 1;
+}
+
+#quiz-fondo #mini {
+    margin: 0 1 0 0;
+}
+
+#feedback {
+    width: 1fr;
+    height: auto;
+    padding: 0 1;
+}
+
+/* ------------------------------------------------ esame */
+#esame-lato {
+    width: 40;
+    border: round #44475a;
+    background: #282a36;
+    padding: 1 2;
+}
+
+#esame-stato {
+    height: auto;
+}
+
+#esame-mini {
+    height: 3;
+    margin: 1 0;
+}
+
+#esame-intro {
+    height: 1fr;
+    border: round #44475a;
+    border-title-color: #6272a4;
+    scrollbar-size-vertical: 1;
+}
+
+#esame-intro Markdown {
+    background: #282a36;
+    margin: 0;
+}
+
+#b-avanti {
+    min-width: 16;
+    margin-left: 1;
+}
+
+Risultato {
+    align: center middle;
+    background: #000000 65%;
+}
+
+#risultato {
+    width: 72;
+    height: auto;
+    max-height: 95%;
+    border: double #ff5555;
+    background: #282a36;
+    padding: 1 2;
+}
+
+#r-testo {
+    width: 100%;
+    margin-bottom: 1;
+}
+
+/* ------------------------------------------------ vittoria */
+Vittoria {
+    align: center middle;
+    background: #000000 65%;
+}
+
+#vittoria {
+    width: 72;
+    height: auto;
+    max-height: 95%;
+    border: double #f1fa8c;
+    background: #282a36;
+    padding: 1 2;
+    align-horizontal: center;
+}
+
+#v-titolo {
+    width: 100%;
+    margin-bottom: 1;
+}
+
+#v-stelle {
+    width: 100%;
+    text-style: bold;
+}
+
+#v-xp {
+    width: 100%;
+    text-align: center;
+    margin: 1 0 0 0;
+}
+
+#v-extra {
+    width: 100%;
+    text-align: center;
+    margin: 1 0;
+}
+
+#v-bottoni {
+    height: auto;
+    align: center middle;
+}
+
+#v-bottoni Button {
+    margin: 0 1;
+}
+
+/* ------------------------------------------------ glossario */
+Glossario {
+    align: center middle;
+    background: #000000 65%;
+}
+
+#glossario {
+    width: 90%;
+    height: 90%;
+    border: double #f1fa8c;
+    background: #282a36;
+    padding: 1 2;
+}
+
+#g-titolo {
+    height: 1;
+    margin-bottom: 1;
+}
+
+#g-cerca {
+    margin-bottom: 1;
+}
+
+#g-lista {
+    height: 1fr;
+    scrollbar-size-vertical: 1;
+}

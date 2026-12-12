@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "serpente"
+version = "1.0.0"
+description = "Impara Python giocando nel terminale, dalle basi al livello PCEP e PCAP"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["textual[syntax]>=8.2,<9"]
+
+[project.scripts]
+serpente = "serpente.app:main"
+
+[tool.setuptools]
+packages = ["serpente", "serpente.livelli"]
+
+[tool.setuptools.package-data]
+serpente = ["*.tcss"]
